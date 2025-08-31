@@ -14,6 +14,7 @@
 #### 实机演示
 <img src="https://gitee.com/canyue2048/trimui_brick_theme_cozy/raw/master/_docImg/%E5%AE%9E%E6%9C%BA%E6%95%88%E6%9E%9C.jpg"  />
 <img src="https://gitee.com/canyue2048/trimui_brick_theme_cozy/raw/master/_docImg/%E5%AE%9E%E6%9C%BA%E6%95%88%E6%9E%9C2.jpg" />
+
 #### 食用方法
 1. Clone本项目
 2. 将`Themes`文件夹内的所有内容，`Copy`到SD卡根目录

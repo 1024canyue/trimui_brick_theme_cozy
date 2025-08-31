@@ -1,37 +1,21 @@
 # trimui_brick_theme_cozy
 
 #### 介绍
-一款Trimui-Brick开源掌机适用的移植主题，适用于Trimui官方系统。
+一款Trimui-Brick开源掌机的移植主题，适用于Trimui官方系统。
 
-#### 软件架构
-软件架构说明
+> 本主题为移植主题，源项目链接：[trimui_brick_theme_cozy](https://github.com/KyleBing/theme-cozy-brick-crossmix)，主题非我原创，如有侵权请联系我。
 
+> 本主题图标包资源来源: [retro-game-console-icons](https://github.com/KyleBing/retro-game-console-icons)，部分图标我进行了修改/重绘，如有需要可以到这获取。
 
-#### 安装教程
+在网上找主题的时候，偶然发现的一款优质主题，但项目是适配CrossMix OS的，有些资源可能不怎么适配。
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+本主题在源项目的基础上进行修改适配，实测完美兼容Trimui-Brick官方1.1.0系统
 
-#### 使用说明
+#### 实机演示
+<img src="123"  />
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+#### 食用方法
+1. Clone本项目
+2. 将`Themes`文件夹内的所有内容，`Copy`到SD卡根目录
+3. 替换同名文件，插卡开机
+4. 选择主题`设置`-`主题`-选择`cozy`
